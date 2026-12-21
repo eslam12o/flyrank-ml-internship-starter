@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eslam Reda — Honest Applied ML</title>
+<meta name="description" content="Eslam Reda proves honest applied ML: grouped validation, leakage control, and a human-reviewed content refresh queue.">
+<style>
+:root{color-scheme:light dark;--bg:#f7f7f4;--card:#fff;--text:#17201b;--muted:#5b665f;--line:#d9ded9;--accent:#0b6b4f}
+@media(prefers-color-scheme:dark){:root{--bg:#101512;--card:#18201b;--text:#edf3ef;--muted:#aebbb2;--line:#2c3830;--accent:#65d6ae}}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+main{max-width:920px;margin:auto;padding:32px 20px 56px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2rem,6vw,4rem);line-height:1.05;margin:.2em 0}h2{margin-top:2em}.lead{font-size:1.15rem;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.metric{font-size:1.8rem;font-weight:800;color:var(--accent)}a{color:var(--accent);font-weight:650}.muted{color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--card)}th,td{padding:12px;border:1px solid var(--line);text-align:left}
+.cta{display:inline-block;margin:8px 8px 0 0;padding:12px 16px;border:1px solid var(--accent);border-radius:999px;text-decoration:none}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Eslam Reda · Data analysis & applied ML</p>
+<h1>Proof, not decoration.</h1>
+<p class="lead">I turn messy search/content data into a human-reviewed action queue with honest validation. My FlyRank project shows leakage control, grouped-by-client testing, and clear limits instead of inflated scores.</p>
+<p>
+<a class="cta" href="https://eslam12o.github.io/flyrank-ml-internship-starter/">Read the paper</a>
+<a class="cta" href="https://github.com/eslam12o/flyrank-ml-internship-starter">Inspect the repository</a>
+<a class="cta" href="https://www.linkedin.com/in/eslam-rada">Contact on LinkedIn</a>
+</p>
+
+<h2>Case study: Which pages should editors review first?</h2>
+<div class="grid">
+<section class="card"><div class="metric">30,000</div><p>Anonymized pages from 32 clients, with a written data contract and leakage exclusions.</p></section>
+<section class="card"><div class="metric">0.6616</div><p>HGB ROC-AUC on 7 unseen clients. Precision@100 was 0.70.</p></section>
+<section class="card"><div class="metric">100</div><p>Pages placed in REFRESH_REVIEW after a minimum prior-demand guard; 900 REVIEW and 29,000 MONITOR.</p></section>
+</div>
+
+<h2>Evidence</h2>
+<table>
+<tr><th>Method</th><th>ROC-AUC</th><th>Precision@100</th></tr>
+<tr><td>Histogram gradient boosting</td><td>0.6616</td><td>0.70</td></tr>
+<tr><td>Transparent baseline</td><td>0.5230</td><td>0.52</td></tr>
+<tr><td>Test base rate</td><td colspan="2">51.1% declining pages</td></tr>
+</table>
+<p><strong>Limitation:</strong> this prioritizes human review. It does not prove that refreshing a page causes traffic recovery. A prospective test on a later export is still needed.</p>
+
+<h2>How I work with AI</h2>
+<div class="grid">
+<section class="card"><h3>Delegate</h3><p>Research, first drafts, code, and comparisons can be delegated with exact facts and constraints.</p></section>
+<section class="card"><h3>Discern</h3><p>I reject inflated validation, invented metrics, wrong accounts, and claims the evidence cannot support.</p></section>
+<section class="card"><h3>Own</h3><p>Identity, payment, graded work, final wording, publishing, and submission stay with me.</p></section>
+</div>
+
+<h2>AI Fluency artifacts</h2>
+<ul>
+<li>Workflow audit: 14 recurring tasks classified by human/AI responsibility.</li>
+<li>Prompt ladder: six versions, one added layer at a time.</li>
+<li>Three Roads: plain HTML/CSS on GitHub Pages chosen over no-code and a framework.</li>
+<li>Agent/MCP guardrails: exact repo, files, approval, write, read-back verification.</li>
+</ul>
+
+<footer>Built as a local FlyRank AI Fluency capstone draft. AI assisted with drafting and building; Eslam owns review, publishing, and submission.</footer>
+</main>
+</body>
+</html>
